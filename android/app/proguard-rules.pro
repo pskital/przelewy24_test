@@ -1,0 +1,2 @@
+-keep class pl.przelewy24.p24lib.** { *; }
+-keep class pl.przelewy24.p24lib.**
